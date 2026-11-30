@@ -65,8 +65,8 @@
 				if(!locate(/obj/effect/decal/ants) in T)
 					new /obj/effect/decal/ants(T)
 					antable = FALSE
-					desc += " It appears to be infested with space ants. Yuck!"
-					reagents.add_reagent(/datum/reagent/ants, 1) // Don't eat things with ants in i you weirdo.
+					desc += " Он[GEND_A_O_I(src)] киш[PLUR_IT_AT(src)] муравьями! Мерзость."
+					reagents.add_reagent(/datum/reagent/ants, 1) // Don't eat things with ants in it you weirdo.
 		else
 			ant_location = T
 
